@@ -1,0 +1,219 @@
+
+/* Basic Design */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5f8;
+    color: #5c3545;
+}
+
+/* Navbar */
+header {
+    background-color: #ffe0eb;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #d63384;
+}
+
+nav a {
+    text-decoration: none;
+    color: #7a3453;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #e83e8c;
+}
+
+/* Home Section */
+/* Home Section */
+.hero {
+    background-image: url("image/im1.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 400px;
+    text-align: center;
+    padding: 120px 20px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+
+/* Shop Now Button */
+.button {
+    display: inline-block;
+    background-color: #e75480;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color: #c93668;
+}
+
+/* Common Sections */
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 25px;
+    color: #d63384;
+}
+
+/* Flower Gallery */
+.flower-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.flower-card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ffd1e0;
+}
+
+.flower-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.flower-card h3 {
+    margin: 10px 0;
+    color: #b83268;
+}
+
+/* Buttons */
+button {
+    background-color: #e75480;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #c93668;
+}
+
+/* About Section */
+#about {
+    background-color: #ffe0eb;
+}
+
+/* Order Section */
+#order {
+    background-color: #fff0f5;
+}
+
+#orderForm input,
+#orderForm textarea {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    margin: 10px auto;
+    border: 1px solid #f3a6c1;
+    border-radius: 5px;
+}
+
+#orderForm textarea {
+    height: 100px;
+}
+
+/* Cart */
+.cart-row {
+    margin: 10px;
+}
+
+.remove-button {
+    background-color: #b83268;
+    margin-left: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #d63384;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Tablet Screen */
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero {
+        height: 350px;
+        padding: 100px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .flower-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile Screen */
+@media (max-width: 450px) {
+
+    .hero {
+        height: 300px;
+        padding: 80px 15px;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .flower-gallery {
+        grid-template-columns: 1fr;
+    }
+}

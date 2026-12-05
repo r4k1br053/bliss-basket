@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bliss Basket</title>
+    <link rel="icon" type="image/png" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h2>Bliss Basket</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#flowers">Flowers</a>
+            <a href="#about">About</a>
+            <a href="#order">Order</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <h1>Beautiful Flowers for Everyone</h1>
+
+        <p>Make your special moments more beautiful.</p>
+
+        <a href="#flowers" class="button">Shop Now</a>
+
+    </section>
+
+    <!-- Flowers Section -->
+    <section id="flowers">
+
+        <h2>Our Flowers</h2>
+
+        <div class="flower-gallery">
+
+            <div class="flower-card">
+                <img src="image\im1.jpeg" alt="Pink Roses">
+                <h3>Red Rose Bouquet</h3>
+                <p>৳1200</p>
+                <button class="add-button" data-name="Red Rose Bouquet" data-price="1200">Add to Cart</button>
+            </div>
+
+            <div class="flower-card">
+                <img src="image\im2.jpeg" alt="Tulips">
+                <h3>Black Rose Bouquet</h3>
+                <p>৳1800</p>
+                <button class="add-button" data-name="Black Rose Bouquet" data-price="1800">Add to Cart</button>
+            </div>
+
+            <div class="flower-card">
+                <img src="image\im3.jpg" alt="White Lilies">
+                <h3>Pink Rose Bouquet</h3>
+                <p>৳950</p>
+                <button class="add-button" data-name="Pink Rose Bouquet" data-price="950">Add to Cart</button>
+            </div>
+
+            <div class="flower-card">
+                <img src="image\im4.jpg" alt="Sunflowers">
+                <h3>White Rose Bouquet</h3>
+                <p>৳2000</p>
+                <button class="add-button" data-name="White Rose Bouquet" data-price="2000">Add to Cart</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h2>About Us</h2>
+
+        <p>
+            Bliss Basket brings beautiful flowers to make
+            your special moments memorable.
+        </p>
+
+    </section>
+
+    <!-- Order Section -->
+    <section id="order">
+
+        <h2>Your Basket</h2>
+
+        <div id="cartItems">Your basket is empty.</div>
+
+        <h3>Total: <span id="cartTotal">৳0</span></h3>
+
+        <h2>Place Your Order</h2>
+
+        <form id="orderForm">
+
+            <input type="text" id="customerName" placeholder="Your Name" required>
+
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+
+            <textarea id="address" placeholder="Your Address" required></textarea>
+
+            <button type="submit">Place Order</button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: blissbasket@gmail.com</p>
+        <p>Phone: 01712097100</p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 Bliss Basket. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
